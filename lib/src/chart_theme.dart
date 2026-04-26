@@ -1,0 +1,1 @@
+enum ChartTheme { light, dark }
